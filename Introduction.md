@@ -1,17 +1,17 @@
-# Calculator-k8s Wiki
+# Calculator-k8s Wiki Home
 
-Welcome to the **Calculator-k8s** project! This project is a Kubernetes-deployed Calculator App that demonstrates full-stack development, containerization, orchestration, and CI/CD automation using modern DevOps practices.
+Welcome to the **Calculator-k8s** wiki! Here you'll find everything you need to understand, deploy, and contribute to this Kubernetes-powered full-stack calculator application. This project demonstrates modern DevOps practices, including containerization, orchestration, and continuous integration/deployment.
 
 **Repository:** [DharshanSR/calculator-k8s](https://github.com/DharshanSR/calculator-k8s)  
-**Technologies:** Docker, ExpressJS, Kubernetes, Minikube, Node.js, Rancher, React
+**Tech Stack:** Docker, Node.js, React, ExpressJS, Kubernetes (Minikube/Rancher)
 
-## Table of Contents
+## Wiki Index
 
-- [Project Overview](./Project-Overview.md)
-- [Architecture](./Architecture.md)
-- [Folder & File Structure](./Folder-File-Structure.md)
-- [Setup & Installation](./Setup-Installation.md)
-- [Deployment with Kubernetes](./Deployment-Kubernetes.md)
-- [DevOps & CI/CD Pipeline](./DevOps-CICD.md)
-- [Calculator Usage & API](./Calculator-Usage-API.md)
-- [Troubleshooting & FAQ](./Troubleshooting-FAQ.md)
+- [1. Project Introduction & Goals](./Project-Introduction-and-Goals.md)
+- [2. Detailed System Architecture](./Detailed-System-Architecture.md)
+- [3. Repository Structure & File Purposes](./Repository-Structure-and-File-Purposes.md)
+- [4. Environment Setup & Installation Guide](./Environment-Setup-and-Installation-Guide.md)
+- [5. Kubernetes Deployment & Management](./Kubernetes-Deployment-and-Management.md)
+- [6. CI/CD Pipeline & DevOps Practices](./CICD-Pipeline-and-DevOps-Practices.md)
+- [7. Calculator Application Usage & API Reference](./Calculator-Application-Usage-and-API-Reference.md)
+- [8. Troubleshooting, FAQ & Support](./Troubleshooting-FAQ-and-Support.md)
